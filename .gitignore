@@ -1,0 +1,27 @@
+# Secrets et variables d'environnement
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+
+# Bases locales et cache
+*.db
+*.sqlite3
+chroma_db/
+faiss_index/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
