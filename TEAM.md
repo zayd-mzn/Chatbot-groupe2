@@ -1,6 +1,6 @@
 # Équipe Groupe 2
 
-| Nom | Rôle | GitHub |
+| Prénom | Rôle | GitHub |
 | :--- | :--- | :--- |
 | Saad (chef) | Chef d'équipe | @SSaadC |
 
