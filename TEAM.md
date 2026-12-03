@@ -10,3 +10,4 @@
 
 ## Devise de l'équipe
 À modifier pendant l'exercice de conflit.
+Cinq talents, une seule ambition!
